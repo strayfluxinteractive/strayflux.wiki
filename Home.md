@@ -7,15 +7,15 @@ Framework
 
 Things a game needs:
 
-Graphics
-Sound effects
-Music
-Configuration
-Logging
-User interfaces
-Input handling
-FSM
-Speed control
-Networking
-AI
-Analytics
+* Graphics
+* Sound effects
+* Music
+* Configuration
+* Logging
+* User interfaces
+* Input handling
+* FSM
+* Speed control
+* Networking
+* AI
+* Analytics
