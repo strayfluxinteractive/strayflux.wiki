@@ -7,6 +7,7 @@ Framework
 
 Things a game needs:
 
+* Resource Manager
 * Graphics
 * Sound effects
 * Music
